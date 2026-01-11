@@ -1,0 +1,40 @@
+{
+  "invitations": {
+    "default": {
+      "recipientName": "Bạn thân mến",
+      "senderName": "Trần Văn Minh",
+      "graduationDate": "15 tháng 06 năm 2024",
+      "ceremonyTime": "08:00",
+      "location": "Hội trường lớn - Trường Đại học Công nghệ",
+      "address": "321 Đường GHI, Quận 9, TP.HCM",
+      "message": "Chúng tôi xin trân trọng kính mời bạn đến dự buổi lễ tốt nghiệp của chúng tôi. Đây sẽ là một dịp đặc biệt để chúng ta cùng nhau chia sẻ niềm vui và tự hào về những thành tựu đã đạt được.",
+      "dressCode": "Trang phục lịch sự",
+      "rsvpContact": "SĐT: 0124-567-890 | Email: graduation@demo.com",
+      "additionalInfo": "Xin vui lòng xác nhận tham gia trước ngày 10/06/2024"
+    },
+    "example1": {
+      "recipientName": "Thầy/Cô thân mến",
+      "senderName": "Lê Thị Lan",
+      "graduationDate": "20 tháng 06 năm 2024",
+      "ceremonyTime": "09:00",
+      "location": "Nhà văn hóa sinh viên",
+      "address": "321 Đường GHI, Quận 9, TP.HCM",
+      "message": "Em xin chân thành cảm ơn thầy/cô đã đồng hành và hướng dẫn em trong suốt quá trình học tập. Em rất mong được gặp thầy/cô tại buổi lễ tốt nghiệp của em.",
+      "dressCode": "Trang phục chính thức",
+      "rsvpContact": "SĐT: 0124-567-890 | Email: student@demo.com",
+      "additionalInfo": "Em sẽ rất vui nếu thầy/cô có thể tham dự"
+    },
+    "example2": {
+      "recipientName": "Gia đình thân yêu",
+      "senderName": "Phạm Văn Long",
+      "graduationDate": "25 tháng 06 năm 2024",
+      "ceremonyTime": "14:00",
+      "location": "Trung tâm hội nghị quốc tế",
+      "address": "321 Đường GHI, Quận 9, TP.HCM",
+      "message": "Con muốn mời gia đình đến dự buổi lễ tốt nghiệp của con. Đây là thành quả của sự nỗ lực và sự ủng hộ của gia đình trong suốt thời gian qua.",
+      "dressCode": "Trang phục trang trọng",
+      "rsvpContact": "SĐT: 0124-567-890 | Email: family@demo.com",
+      "additionalInfo": "Con rất mong được chia sẻ niềm vui này với gia đình"
+    }
+  }
+}

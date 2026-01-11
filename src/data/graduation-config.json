@@ -1,0 +1,215 @@
+{
+  "default": {
+    "theme": {
+      "name": "default",
+      "background": {
+        "from": "from-amber-50",
+        "via": "via-orange-50",
+        "to": "to-rose-50"
+      },
+      "envelope": {
+        "from": "from-rose-200",
+        "to": "to-pink-300"
+      },
+      "envelopeInner": {
+        "from": "from-pink-50",
+        "to": "to-rose-100"
+      },
+      "primaryColor": "rose-500",
+      "secondaryColor": "amber-400",
+      "textColor": "gray-700",
+      "accentColor": "rose-600"
+    },
+    "content": {
+      "title": "Lời Mời Tốt Nghiệp",
+      "subtitle": "Một khoảnh khắc đáng nhớ trong hành trình của em",
+      "greeting": "Gửi tới các bạn/anh/chị thân mến,",
+      "body": [
+        "Sau những năm tháng miệt mài học tập và rèn luyện, Em đã hoàn thành chương trình đại học và đã bước vào một chương mới của cuộc đời.",
+        "Để ghi dấu khoảnh khắc đặc biệt này, Em trân trọng kính mời các bạn/anh/chị đến tham dự Lễ Tốt Nghiệp của Em.",
+        "Mọi người đi nhớ mang sẵn chai nước và ổ bánh mì để ăn tạm vì trường làm hơi lâu.",
+        "Sự hiện diện của các bạn/anh/chị sẽ là niềm vinh dự và động lực lớn lao cho Em trong hành trình phía trước.",
+        "Em mong được chia sẻ niềm vui này cùng mọi người và cảm ơn sự đồng hành, hỗ trợ trong suốt thời gian qua."
+      ],
+      "closing": "Trân trọng kính mời bạn/anh/chị!",
+      "signature": "Em xin chân thành cảm ơn! Nguyễn Văn Minh.",
+      "date": "10 Giờ - Ngày 15 tháng 6 năm 2024",
+      "location": "Hội trường A - Khu nhà A - Trường Đại học Công nghệ",
+      "link_location": "https://maps.example.com/location"
+    },
+    "images": [
+      {
+        "src": "/src/assets/img/avt_2/4.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_2/11.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_3/4.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_1/11.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_1/5.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_3/11.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      }
+    ]
+  },
+  "dung": {
+    "theme": {
+      "name": "Minh",
+      "background": {
+        "from": "from-blue-50",
+        "via": "via-indigo-50",
+        "to": "to-purple-50"
+      },
+      "envelope": {
+        "from": "from-blue-200",
+        "to": "to-indigo-300"
+      },
+      "envelopeInner": {
+        "from": "from-blue-50",
+        "to": "to-indigo-100"
+      },
+      "primaryColor": "blue-500",
+      "secondaryColor": "indigo-400",
+      "textColor": "gray-700",
+      "accentColor": "blue-600"
+    },
+    "content": {
+      "title": "Lời Mời Tốt Nghiệp",
+      "subtitle": "Một khoảnh khắc đáng nhớ trong hành trình của em",
+      "greeting": "Gửi tới các bạn/anh/chị thân mến,",
+      "body": [
+        "Sau những năm tháng miệt mài học tập và rèn luyện, Em đã hoàn thành chương trình đại học và đã bước vào một chương mới của cuộc đời.",
+        "Để ghi dấu khoảnh khắc đặc biệt này, Em trân trọng kính các bạn/anh/chị đến tham dự Lễ Tốt Nghiệp của Em.",
+        "Mọi người đi nhớ mang sẵn chai nước và ổ bánh mì để ăn tạm vì trường làm hơi lâu.",
+        "Sự hiện diện của các bạn/anh/chị sẽ là niềm vinh dự và động lực lớn lao cho Em trong hành trình phía trước.",
+        "Em mong được chia sẻ niềm vui này cùng mọi người và cảm ơn sự đồng hành, hỗ trợ trong suốt thời gian qua."
+      ],
+      "closing": "Trân trọng kính mời bạn!",
+      "signature": "Em xin chân thành cảm ơn! Nguyễn Văn Minh.",
+      "date": "10 Giờ - Ngày 15 tháng 6 năm 2024",
+      "location": "Hội trường A - Khu nhà A - Trường Đại học Công nghệ",
+      "link_location": "https://maps.example.com/location"
+    },
+    "images": [
+      {
+        "src": "/src/assets/img/avt_2/4.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_2/11.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_2/2.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_1/11.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_1/9.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_1/8.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      }
+    ]
+  },
+  "to-thanh": {
+    "theme": {
+      "name": "Thành - Tô",
+      "background": {
+        "from": "from-blue-50",
+        "via": "via-indigo-50",
+        "to": "to-purple-50"
+      },
+      "envelope": {
+        "from": "from-blue-200",
+        "to": "to-indigo-300"
+      },
+      "envelopeInner": {
+        "from": "from-blue-50",
+        "to": "to-indigo-100"
+      },
+      "primaryColor": "blue-500",
+      "secondaryColor": "indigo-400",
+      "textColor": "gray-700",
+      "accentColor": "blue-600"
+    },
+    "content": {
+      "title": "Lời Mời Tốt Nghiệp",
+      "subtitle": "Một khoảnh khắc đáng nhớ trong hành trình của mình",
+      "greeting": "Gửi tới bạn Linh thân mến,",
+      "body": [
+        "Sau những ngày tháng kiệt sức trên trường, Tui đã hoàn thành chương trình đại học và tham gia thị trường lao động :3 .",
+        "Để ghi dấu khoảnh khắc đặc biệt này, Tui trân trọng kính mời các bạn đến tham dự Lễ Tốt Nghiệp của mình.",
+        "Bạn đi nhớ mang sẵn chai nước và ổ bánh mì để ăn tạm vì trường làm hơi lâu.",
+        "Sự hiện diện của bạn sẽ là niềm vinh dự và động lực lớn lao cho mình trong hành trình phía trước.",
+        "Mong được chia sẻ niềm vui này cùng bạn và cảm ơn sự đồng hành, hỗ trợ trong suốt thời gian qua. Nhớ kéo rank mình với nhé"
+      ],
+      "closing": "Trân trọng kính mời bạn ML!",
+      "signature": "Em xin chân thành cảm ơn! Nguyễn Văn Minh.",
+      "date": "10 Giờ - Ngày 15 tháng 6 năm 2024",
+      "location": "Sảnh chính - Khu nhà B - Trường Đại học Công nghệ",
+      "link_location": "https://maps.example.com/location"
+    },
+    "images": [
+      {
+        "src": "/src/assets/img/avt_2/3.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_3/7.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_2/12.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_1/8.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_1/6.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      },
+      {
+        "src": "/src/assets/img/avt_3/6.png",
+        "alt": "Kỷ niệm",
+        "text": "Kỷ niệm"
+      }
+    ]
+  }
+}

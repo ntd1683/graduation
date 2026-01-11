@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  color: #213547;
+  background-color: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFB6C1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF91A4;
+}
+
+/* Tối ưu: Floating particles animation với GPU acceleration */
+@keyframes float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -20px, 0); }
+}
+
+.floating-particle {
+  animation: float 3s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Tối ưu: Sparkle animation */
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale3d(0, 0, 1); }
+  50% { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+
+.sparkle {
+  animation: sparkle 2.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Tối ưu: 3D rotation for envelope opening với GPU acceleration */
+.rotate-x-180 {
+  transform: rotateX(180deg);
+  will-change: transform;
+}
+
+/* Radial gradient utility */
+.bg-gradient-radial {
+  background: radial-gradient(circle, var(--tw-gradient-stops));
+}
+
+/* Tối ưu: Envelope specific animations */
+@keyframes envelopeOpen {
+  0% { transform: rotateX(0deg) translate3d(0, 0, 0) scale3d(1, 1, 1); }
+  50% { transform: rotateX(90deg) translate3d(0, -10px, 0) scale3d(1.05, 1.05, 1); }
+  100% { transform: rotateX(180deg) translate3d(0, -20px, 0) scale3d(1.1, 1.1, 1); }
+}
+
+.envelope-opening {
+  animation: envelopeOpen 1.2s ease-in-out forwards;
+  will-change: transform;
+}
+
+/* Tối ưu: Enhanced sparkle effect */
+@keyframes sparkleBurst {
+  0% { 
+    opacity: 0; 
+    transform: scale3d(0, 0, 1) rotate(0deg); 
+  }
+  50% { 
+    opacity: 1; 
+    transform: scale3d(1.5, 1.5, 1) rotate(180deg); 
+  }
+  100% { 
+    opacity: 0; 
+    transform: scale3d(0, 0, 1) rotate(360deg); 
+  }
+}
+
+.sparkle-burst {
+  animation: sparkleBurst 1.5s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+/* Tối ưu: Performance improvements */
+* {
+  box-sizing: border-box;
+}
+
+/* Tối ưu: Giảm repaints */
+.animate-spin,
+.animate-pulse,
+.animate-ping,
+.animate-sparkle {
+  will-change: transform, opacity;
+}
+
+/* Tối ưu: GPU acceleration cho transforms */
+.transform {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
